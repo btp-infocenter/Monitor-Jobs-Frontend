@@ -1,0 +1,6 @@
+# Cliente IPS, producción: org "IPS - Instituto de Prevision Social_ips-wsje9mxl", space "Space" (US East).
+#   bash deploy.sh vars-ips-prd.yml
+# suffix: texto único para que la URL no choque con la de otros clientes de la región.
+# domain: dominio de apps de la región.
+suffix: ips-prd
+domain: cfapps.us10-001.hana.ondemand.com

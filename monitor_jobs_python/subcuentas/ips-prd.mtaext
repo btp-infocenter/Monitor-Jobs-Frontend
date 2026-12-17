@@ -1,0 +1,7 @@
+# App principal en la subcuenta de producción de IPS (org "IPS - Instituto de Prevision Social_ips-wsje9mxl", space "Space").
+#   desplegar-principal
+_schema-version: "3.3"
+ID: monitor-jobs-ips-prd
+extends: monitor-jobs
+parameters:
+  suffix: ips-prd

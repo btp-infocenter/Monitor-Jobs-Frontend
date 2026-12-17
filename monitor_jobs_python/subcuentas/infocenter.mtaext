@@ -1,0 +1,7 @@
+# App principal en la subcuenta de pruebas de Infocenter (org infocenter-test-f6pc1wdy, space test-infocenter).
+#   desplegar-principal
+_schema-version: "3.3"
+ID: monitor-jobs-infocenter
+extends: monitor-jobs
+parameters:
+  suffix: infocenter

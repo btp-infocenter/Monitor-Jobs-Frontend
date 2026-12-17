@@ -1,0 +1,15 @@
+{
+  "authenticationMethod": "none",
+  "websockets": {
+    "enabled": true
+  },
+  "routes": [
+    {
+      "source": "^/(.*)$",
+      "target": "/$1",
+      "destination": "monitor-jobs",
+      "authenticationType": "none",
+      "csrfProtection": false
+    }
+  ]
+}

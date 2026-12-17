@@ -1,0 +1,32 @@
+# Despliegue en SAP BTP Cloud Foundry. Variables en vars.yml:
+#   cf push --vars-file vars.yml
+#
+# Una sola app con dos procesos (start.sh):
+#   - approuter (Node): única entrada pública, exige login con XSUAA.
+#   - Streamlit (Python): escucha solo en 127.0.0.1:8501 dentro del contenedor.
+applications:
+  - name: monitor-jobs
+    path: .
+    stack: cflinuxfs5
+    buildpacks:
+      - python_buildpack
+      - nodejs_buildpack
+    memory: 1G
+    disk_quota: 2G
+    instances: 1 # Streamlit guarda el estado de cada usuario en memoria.
+    command: bash start.sh
+    routes:
+      - route: monitor-jobs-((suffix)).((domain))
+    env:
+      APPROUTER_URL: https://monitor-jobs-((suffix)).((domain))
+      destinations: >
+        [{"name": "monitor-jobs",
+          "url": "http://127.0.0.1:8501",
+          "forwardAuthToken": false,
+          "timeout": 120000}]
+    services:
+      - monitor-jobs-xsuaa
+      # Los sistemas son destinations de la subcuenta con la propiedad monitorjobs.name.
+      - monitor-jobs-destination
+      # Proxy hacia el Cloud Connector para las destinations OnPremise.
+      - monitor-jobs-connectivity

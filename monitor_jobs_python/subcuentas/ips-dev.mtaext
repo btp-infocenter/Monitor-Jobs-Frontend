@@ -1,7 +1,0 @@
-# Copia principal en la subcuenta ips-dev (org ips-dev, space dev).
-#   cf deploy mta_archives/monitor-jobs_<version>.mtar -e subcuentas/ips-dev.mtaext
-_schema-version: "3.3"
-ID: monitor-jobs-ips-dev
-extends: monitor-jobs
-parameters:
-  suffix: ips-dev

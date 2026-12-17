@@ -1,6 +1,0 @@
-# Cliente IPS, org ips-dev, space dev (Trial US East).
-#   bash deploy.sh vars-ips-dev.yml
-# suffix: texto único para que la URL no choque con la de otros clientes de la región.
-# domain: dominio de apps de la región.
-suffix: ips-dev
-domain: cfapps.us10-001.hana.ondemand.com

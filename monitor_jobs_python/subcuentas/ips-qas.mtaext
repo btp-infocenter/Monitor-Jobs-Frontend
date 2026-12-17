@@ -1,7 +1,0 @@
-# App principal en la subcuenta de QAS de IPS (org "IPS - Instituto de Prevision Social_ips-des", space "space").
-#   desplegar-principal
-_schema-version: "3.3"
-ID: monitor-jobs-ips-qas
-extends: monitor-jobs
-parameters:
-  suffix: ips-qas

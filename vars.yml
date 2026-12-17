@@ -1,0 +1,8 @@
+# Valores para `cf push --vars-file vars.yml`.
+# suffix: texto único para que las URLs no choquen con las de otras cuentas
+#         (minúsculas, números y guiones).
+# domain: dominio de apps de la región.
+#   Trial US East (VA):      cfapps.us10-001.hana.ondemand.com
+#   Productiva US East (VA): cfapps.us10.hana.ondemand.com
+suffix: infocenter
+domain: cfapps.us10-001.hana.ondemand.com

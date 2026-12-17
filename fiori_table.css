@@ -1,0 +1,119 @@
+/* Tabla Fiori (sap.m.Table, Horizon): sin líneas verticales, filas altas y cabecera
+   en color de etiqueta. Las variables --fiori-* vienen de fiori.css y app.py. */
+
+.fiori-table {
+  max-height: 43rem;
+  overflow: auto;
+  border-top: 1px solid var(--fiori-border);
+  font-size: 0.875rem;
+  color: var(--fiori-text);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 2.75rem;
+  padding: 0 0.5rem;
+  background: var(--fiori-surface);
+  box-shadow: inset 0 -1px var(--fiori-border);
+  text-align: start;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+th button {
+  all: unset;
+  cursor: pointer;
+  color: var(--fiori-label);
+  font: inherit;
+}
+
+th button:hover,
+th button:focus-visible {
+  color: var(--fiori-text);
+}
+
+.sort {
+  margin-inline-start: 0.375rem;
+  color: var(--fiori-brand);
+  font-size: 0.625rem;
+}
+
+td {
+  height: 3rem;
+  padding: 0.375rem 0.5rem;
+  border-bottom: 1px solid var(--fiori-border);
+  white-space: nowrap;
+}
+
+th:first-child,
+td:first-child {
+  padding-inline-start: 1rem;
+}
+
+.end {
+  text-align: end;
+}
+
+tbody tr {
+  cursor: pointer;
+  outline: none;
+}
+
+tbody tr:hover {
+  background: var(--fiori-hover);
+}
+
+tbody tr:focus-visible {
+  box-shadow: inset 0 0 0 0.125rem var(--fiori-brand);
+}
+
+tbody tr.selected {
+  background: var(--fiori-selected);
+}
+
+tbody tr.selected td {
+  border-bottom-color: var(--fiori-brand);
+}
+
+tbody tr:last-child:not(.selected) td {
+  border-bottom-color: transparent;
+}
+
+.title {
+  display: block;
+  font-weight: 700;
+}
+
+.subtitle {
+  display: block;
+  color: var(--fiori-label);
+  font-size: 0.75rem;
+}
+
+.status {
+  font-weight: 700;
+}
+
+/* Indicador de navegación al final de cada fila. */
+.navigation {
+  width: 2.5rem;
+  padding: 0;
+}
+
+td.navigation::after {
+  content: "";
+  display: block;
+  width: 0.4375rem;
+  height: 0.4375rem;
+  margin: 0 auto;
+  border-top: 0.09375rem solid var(--fiori-label);
+  border-right: 0.09375rem solid var(--fiori-label);
+  transform: rotate(45deg);
+}

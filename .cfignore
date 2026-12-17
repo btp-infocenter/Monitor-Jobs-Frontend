@@ -1,0 +1,21 @@
+# Archivos que `cf push` no sube.
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.streamlit/secrets.toml
+tests/
+vars.yml
+vars-*.yml
+mta.yaml
+mta_archives/
+subcuentas/
+Makefile_*.mta
+desplegar-*
+armar-*
+manifest.yml
+xs-security.json
+deploy.sh
+secrets.example.toml
+README.md
+.vscode/

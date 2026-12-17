@@ -1,0 +1,6 @@
+# El cambio de modo claro/oscuro usa los temas [theme.light] y [theme.dark] y la clave
+# con la que esta versión guarda el modo en el navegador (THEME_SCRIPT en app.py).
+streamlit>=1.67,<1.68
+pandas>=2.2,<3
+Jinja2>=3.1,<4
+tzdata>=2025.2

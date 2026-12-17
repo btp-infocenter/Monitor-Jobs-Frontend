@@ -1,0 +1,31 @@
+{
+  "xsappname": "monitor-jobs",
+  "tenant-mode": "dedicated",
+  "description": "Monitor de jobs SAP",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.Viewer",
+      "description": "Ver jobs de fondo"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "Viewer",
+      "description": "Ver jobs de fondo",
+      "scope-references": ["$XSAPPNAME.Viewer"]
+    }
+  ],
+  "role-collections": [
+    {
+      "name": "MonitorJobs_Viewer",
+      "description": "Acceso al Monitor de jobs SAP",
+      "role-template-references": ["$XSAPPNAME.Viewer"]
+    }
+  ],
+  "oauth2-configuration": {
+    "redirect-uris": [
+      "https://*.cfapps.us10-001.hana.ondemand.com/**",
+      "https://*.cfapps.us10.hana.ondemand.com/**"
+    ]
+  }
+}
